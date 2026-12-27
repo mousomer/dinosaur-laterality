@@ -11,7 +11,7 @@ One row records a published positive scalar pair, not a reconstructed measuremen
 | source_locator | Table number, section or exact row where needed |
 | specimen_id | Published catalog identifier; not yet globally alias-normalized |
 | taxon, group | As reported or cautious clade designation; not certified current taxonomy |
-| region | limb, skull, pelvis or dentition |
+| region | limb, skull, pelvis, dentition or braincase (including endosseous labyrinth and cranial bone) |
 | structure | Anatomical element |
 | position | Homologous serial position, e.g. digit IV-2 or alveolus 12 |
 | metric | Source measurement definition, retaining specific axis when known |
@@ -42,9 +42,18 @@ Left and right always mean anatomical sides, not page orientation. cm → mm is 
 | source_side_conflict, ambiguous_position | Side, specimen identification or homologous position ambiguous |
 | cross_source_conflict | Published values conflict for a specimen/trait |
 | uncertain_count | Count uncertainty explicit in source |
+| tooth_stage_unreviewed | Eruption, wear, functional/replacement state and crown comparability not yet evaluated |
 
 Excluded rows are retained for audit/negative controls. Pending rows must not enter confirmatory analysis. Approval requires a second transcription check, specimen-level preservation review and documented disposition of all flags; flags carrying irreversible incompatibilities cannot be silently waived. Preserve the audit trail before editing. The initial data have no approved rows.
 
 ## Source registry
 
 Fields: stable source ID, human citation label, article URL, data URL, specific locator, acquisition status, notes. Status: transcribed (at least one row), located_access_unverified (identified dataset not yet downloaded/verified), blocked, or lead. A link is not a verified license; inspect original terms before redistributing source files.
+
+## Braincase readings and derived means
+
+`braincase_replicates.csv` records source, table, specimen, taxon, canal, anatomical side, within-side reading index, measured diameter (mm) and verification. The index preserves source order, not an asserted cross-side match. The sampling unit remains the specimen, not the reading.
+
+`derived_braincase_pairs.csv` stores separately calculated arithmetic means and reading counts per side, source provenance and QC state. A mean of five published values can have more decimal digits than any individual reading; those digits reflect arithmetic, not measurement precision. These rows are not direct published pairs and must not be double-counted with raw readings. Both tables are single-transcription / pending-review evidence.
+
+The acquisition manifest distinguishes a transcribed published table from an original data file that is blocked, unverified or ineligible. A source may be transcribed without acquiring its original models.
