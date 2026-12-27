@@ -1,0 +1,4 @@
+source_id,source_locator,specimen_id,taxon,structure,metric,left_mm,right_mm,n_left,n_right,qc_status,verification
+malawisaurus2019,Table 2,Mal-202-1,Malawisaurus dixeyi,rostral semicircular canal,arithmetic mean diameter (derived),15.30,15.424,5,5,pending_review,single_transcription
+malawisaurus2019,Table 2,Mal-202-1,Malawisaurus dixeyi,caudal semicircular canal,arithmetic mean diameter (derived),11.402,11.356,5,5,pending_review,single_transcription
+malawisaurus2019,Table 2,Mal-202-1,Malawisaurus dixeyi,lateral semicircular canal,arithmetic mean diameter (derived),9.258,9.44,5,5,pending_review,single_transcription
